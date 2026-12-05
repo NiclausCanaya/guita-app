@@ -84,6 +84,9 @@
     }
     noscript p { color: var(--muted); }
   </style>
+  <noscript>
+    <meta http-equiv="refresh" content="0;url=https://script.google.com/macros/s/AKfycbzWeuSOrRmTpKVg-yxmsTtd0J4SZfoY9kDHuzB5Jtfy2KuFi0bpVUFncKaxefRADacpqg/exec">
+  </noscript>
 </head>
 <body>
   <main>
@@ -92,15 +95,13 @@
     <p class="help" id="help">Para el ícono en el teléfono: Menú → Agregar a pantalla de inicio.</p>
     <div class="actions">
       <button type="button" class="btn secondary" id="btnInstall" hidden>Instalar</button>
-      <a class="btn" id="open" href="#">Abrir la app</a>
+      <a class="btn" id="open" href="https://script.google.com/macros/s/AKfycbzWeuSOrRmTpKVg-yxmsTtd0J4SZfoY9kDHuzB5Jtfy2KuFi0bpVUFncKaxefRADacpqg/exec">Abrir la app</a>
     </div>
     <p class="note" id="pending" hidden>Todavía falta conectar la URL de la app.</p>
   </main>
   <script>
-    // FALTA: pegar acá la URL /exec de producción de la copia definitiva
-    // (planilla 1yoJoiS1ir--_djsNB1YB6Z3X7K9eEC9_Ed7z7h3ppZE).
-    // No usar la /exec del 1/11/2026: era la app de la planilla original.
-    const EXEC_URL = '';
+    // URL /exec de la copia definitiva (deployment del 08/11/2026, Solo yo).
+    const EXEC_URL = 'https://script.google.com/macros/s/AKfycbzWeuSOrRmTpKVg-yxmsTtd0J4SZfoY9kDHuzB5Jtfy2KuFi0bpVUFncKaxefRADacpqg/exec';
 
     function canGo() {
       return /^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec\/?$/.test(EXEC_URL);
@@ -150,7 +151,7 @@
     });
   </script>
   <noscript>
-    <p>Activá JavaScript para abrir la app.</p>
+    <p><a href="https://script.google.com/macros/s/AKfycbzWeuSOrRmTpKVg-yxmsTtd0J4SZfoY9kDHuzB5Jtfy2KuFi0bpVUFncKaxefRADacpqg/exec">Abrir la app</a></p>
   </noscript>
 </body>
 </html>
